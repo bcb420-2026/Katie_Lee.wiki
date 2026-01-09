@@ -8,4 +8,4 @@ _Hello, welcome to my wiki!_ 🌸
 **Program:** Bioinformatics & Computational Biology Specialist<br>
 
 ## Journal Entries
-1. Account Setup and Docker Download
+1. [Account Setup and Docker Download](https://github.com/bcb420-2026/Katie_Lee/wiki/%231-Account-Setup-and-Docker-Download)
