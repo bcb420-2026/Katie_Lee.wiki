@@ -1,0 +1,11 @@
+![](https://i.gifer.com/JYEx.gif)\
+_Hello, welcome to my wiki!_ 🌸
+
+## Introduction
+
+**Name:** Katie Lee<br>
+**Email:** katiedain.lee@mail.utoronto.ca<br>
+**Program:** Bioinformatics & Computational Biology Specialist<br>
+
+## Journal Entries
+1. Account Setup and Docker Download
