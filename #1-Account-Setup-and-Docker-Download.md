@@ -20,7 +20,8 @@ docker pull risserlin/bcb420-base-image:winter2026-arm64
 docker run -e PASSWORD=changeit  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64
 ```
 * Opening `http://localhost:8787/` opens up this page:
-<img width="1438" height="662" alt="Screenshot 2026-01-09 at 12 07 25 PM" src="https://github.com/user-attachments/assets/2e26f1f1-42d5-40bc-bdcc-af19d5e257c8" />
+<img width="1435" height="535" alt="Screenshot 2026-01-09 at 12 16 13 PM" src="https://github.com/user-attachments/assets/8df21b4d-5f60-4e64-9a3c-68abcb197eaa" />
+
 
 
 
