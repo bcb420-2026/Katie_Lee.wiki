@@ -1,4 +1,3 @@
-![](https://i.gifer.com/JYEx.gif)\
 _Hello, welcome to my wiki!_ 🌸
 
 ## Introduction
