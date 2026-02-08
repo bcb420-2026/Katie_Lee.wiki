@@ -12,5 +12,5 @@ _Hello, welcome to my wiki!_ 🌸
 3. [Prepatory Material](https://github.com/bcb420-2026/Katie_Lee/wiki/3.-Preparatory-Material)
 4. [Creating my own Dockerfile](https://github.com/bcb420-2026/Katie_Lee/wiki/4.-Creating-my-own-Dockerfile)
 5. [A1 - Dataset Selection](https://github.com/bcb420-2026/Katie_Lee/wiki/5.-Dataset-Selection)
-6. [A1 - Cleaning, Normalization](https://github.com/bcb420-2026/Katie_Lee/wiki/6.-Cleaning,-Normalization,-DGE)
+6. [A1 - Cleaning the Dataset](https://github.com/bcb420-2026/Katie_Lee/wiki/6.-Cleaning-the-Dataset)
 
